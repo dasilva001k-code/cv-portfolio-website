@@ -13,4 +13,4 @@ echo "TOTAL new learning comments: $(( $(grep "// new:" app.js | wc -l) + $(grep
 echo ""
 echo "Report generated on: $(date)"
 echo "========================================"
-} | tee aldo_bash_report.txt
+} | tee bash_report.txt
