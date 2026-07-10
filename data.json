@@ -1,0 +1,47 @@
+{
+  "name": "Aldo Dasylva",
+  "title": "Computer Science Student",
+  "about": "Student looking forward to learn and improve my understing in computer science.",
+  
+  "contact": {
+    "email": "dasilvankunze@gmail.com",
+    "phone": "+491773459034",
+    "location": "Leipzig, Germany"
+  },
+
+  "education": [
+    {
+      "degree": "Bachelor of Computer Science",
+      "institution": "Lancaster Leipzig University",
+      "year": "2025 - Present"
+    }
+  ],
+
+  "skills": [
+    "HTML",
+    "Python",
+    "Microsoft Office",
+    "Problem Solving"
+  ],
+
+  "projects": [
+    {
+      "name": "Vending machine program",
+      "description": "Created a program that would suit a vending machine system for better understanding of a vending machine."
+    },
+    {
+      "name": "Personal Portfolio Website",
+      "description": "Created a personal website using HTML and CSS to showcase projects and skills."
+    }
+  ],
+
+  "achievements": [
+    "Completed amateur programming course.",
+    "Participated in university activities.",
+    "Partial Work at the Amazon company."
+  ],
+
+  "languages": [
+    "English"
+  ]
+}
